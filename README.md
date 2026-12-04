@@ -8,70 +8,48 @@
 
 <div align="center">
   
-  <img height="200" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjVsb3czancycnZuNmVsbTM5ZXlkMGY0eXpibm16YzkwaDNrM2hkOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KphDFbotQHzU5LBnBu/giphy.gif"/>
-  <img height="200" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmtlbGZzazR3a2l2eHl1dnZwYWhrOTV5cXhnbDY1amp4OGljNGp4ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ieBWQkIVEELhbizGAp/giphy.gif"/>
-  <img height="200" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnN4aHZobTdhcjN5eW9kcHVuamRxa3FmN3V1aDNqeGh0bGlleGRwcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zLrMT1J1RuJ9u/giphy.gif"/>
+  <img width="524" height="474" alt="face" src="https://github.com/user-attachments/assets/b729e10e-d22a-4a63-9989-fcba5cff3ece" />
+
 
 </div>
 
-```cpp
-#include <human>
-#include <security>
-#include <low_level>
-#include <curiosity>
-#include <dumb_decisions>
+```bash
+#!/bin/bash
 
-namespace Tetstack {
+name="Tetstack"
+role="security researcher"
+also="systems engineer"
+# more deleted repos than shipped
+# ones. it's fine.
 
-    struct Operator {
-        const char*  alias     = "Tetstack";
-        const char*  role      = "Security Researcher / Systems Engineer";
-        const char*  status    = "more deleted repos than shipped ones. it's fine.";
-    };
+focus=(
+  "offensive security"
+  "binary internals"
+  "reverse engineering"
+)
 
-    enum class Focus {
-        OffensiveSecurity,
-        BinaryInternals,
-        ReverseEngineering
-    };
+stack=(C C++ C# asm Go Rust Python
+       TypeScript Bash "and more")
 
-    using Stack = std::tuple<
-        C, Cpp, CSharp, Assembly,
-        Go, Rust, Python, TypeScript, Bash, and more
-    >;
+projects=(TheDoom KiOS KASCVE)
 
-    class Projects {
-    public:
-        void TheDoom();
-        void KiOS();
-        void KASCVE();
-    };
+# stuff i nerd out about:
+#  - buffer overflows
+#  - CVE archaeology
+#  - ELF internals
+#  - why your binary segfaults at 3am
+#  - regex (yes, it's fun. fight me)
+#  - anything in my reach
 
-    constexpr auto topics() {
-        return std::array{
-            "buffer overflows",
-            "CVE archaeology",
-            "ELF internals",
-            "why your binary segfaults at 3 AM",
-            "regex (yes, it's fun. fight me)",
-            "anything in my reach"
-        };
-    }
+motto="break things on purpose,
+so the bad guys can't. jk"
 
-    inline constexpr const char* motto =
-        "break things on purpose, so the bad guys can't.JK";
-
-}
-
-int main() {
-    while (true) {
-        learn();
-        build();
-        break_something();
-        fix_it_properly();
-    }
-    return 0;
-}
+while true; do
+  learn
+  build
+  break_something
+  fix_it_properly
+done
 ```
 ###
 
