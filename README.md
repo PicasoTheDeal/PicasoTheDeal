@@ -2,8 +2,8 @@
 
 <p align="center"> 
   <img src="https://gitviews.com/user/PicasoTheDeal.svg?style=for-the-badge&label=Observed&color=white&base=0"/>
-  <a href="https://isitreallyme.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?logo=devdotto&logoColor=white" alt="Portfolio"></a>
-  <a href="https://engineering-logs.pages.dev/"><img src="https://img.shields.io/badge/Blog-0A0A0A?logo=devdotto&logoColor=white" alt="Blog"></a>
+  <a href="https://tetstack.dev/"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?logo=devdotto&logoColor=white" alt="Portfolio"></a>
+  <a href="https://logs.tetstack.dev/"><img src="https://img.shields.io/badge/Blog-0A0A0A?logo=devdotto&logoColor=white" alt="Blog"></a>
 </p>
 
 <div align="center">
