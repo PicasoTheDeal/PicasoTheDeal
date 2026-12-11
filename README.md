@@ -19,37 +19,21 @@
 name="Tetstack"
 role="security researcher"
 also="systems engineer"
-# more deleted repos than shipped
-# ones. it's fine.
 
 focus=(
   "offensive security"
   "binary internals"
   "reverse engineering"
+  "Defense Software"
+  "Random Tech I will find interesting in a couple of month"
 )
 
-stack=(C C++ C# asm Go Rust Python
-       TypeScript Bash "and more")
-
-projects=(TheDoom KiOS KASCVE)
-
-# stuff i nerd out about:
+# stuff i am interested out about:
 #  - buffer overflows
 #  - CVE archaeology
 #  - ELF internals
-#  - why your binary segfaults at 3am
-#  - regex (yes, it's fun. fight me)
+#  - Random Software's
 #  - anything in my reach
-
-motto="break things on purpose,
-so the bad guys can't. jk"
-
-while true; do
-  learn
-  build
-  break_something
-  fix_it_properly
-done
 ```
 ###
 
